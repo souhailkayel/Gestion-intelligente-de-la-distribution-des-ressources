@@ -1,0 +1,3 @@
+ID demande :1;ID benificiare :1;ID ressource :5;Quantite :10
+ID demande :2;ID benificiare :5;ID ressource :1;Quantite :22
+ID demande :3;ID benificiare :7;ID ressource :2;Quantite :23

@@ -1,0 +1,7 @@
+ID benificiare: 1; Nom benificiare: Ste_Bati_Sud;Adresse :Zone_Ind_Manouba;Num_tel :22458910
+ID benificiare: 2; Nom benificiare: Entreprise_ElAmel;Adresse :Rue_de_Marseille_Tunis;Num_tel :98312456
+ID benificiare: 3; Nom benificiare: Chantier_Nord;Adresse :Route_Bizerte_Km5;Num_tel :55789123
+ID benificiare: 4; Nom benificiare: Sarl_Travaux_Plus;Adresse :Cite_El_Khadra_Tunis;Num_tel :71604890
+ID benificiare: 5; Nom benificiare: Artisan_Ben_Ali;Adresse :Avenue_Independance_Ariana;Num_tel :29845120
+ID benificiare: 6; Nom benificiare: mehrez;Adresse :tunis;Num_tel :7788899
+ID benificiare: 7; Nom benificiare: naim;Adresse :menzel tmim;Num_tel :987654

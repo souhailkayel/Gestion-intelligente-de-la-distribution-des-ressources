@@ -1,0 +1,10 @@
+id:1 idDem:1 idRes:1 beneficiaire:Ste_Bati_Sud quantite:30 date:28/11/2026
+id:2 idDem:2 idRes:2 beneficiaire:Entreprise_ElAmel quantite:20 date:29/11/2026
+id:3 idDem:3 idRes:1 beneficiaire:Ste_Bati_Sud quantite:45 date:30/11/2026
+id:4 idDem:4 idRes:5 beneficiaire:Chantier_Nord quantite:10 date:01/12/2026
+id:5 idDem:5 idRes:3 beneficiaire:Sarl_Travaux_Plus quantite:15 date:02/12/2026
+id:6 idDem:6 idRes:7 beneficiaire:Artisan_Ben_Ali quantite:25 date:03/12/2026
+id:7 idDem:7 idRes:2 beneficiaire:Entreprise_ElAmel quantite:15 date:04/12/2026
+id:103 idDem:103 idRes:5 beneficiaire:Chantier_Nord quantite:5 date:14/11/5500
+id:104 idDem:104 idRes:6 beneficiaire:Sarl_Travaux_Plus quantite:1 date:20/22/1569
+id:112 idDem:112 idRes:1 beneficiaire:Ste_Bati_Sud quantite:12 date:1/1/2001

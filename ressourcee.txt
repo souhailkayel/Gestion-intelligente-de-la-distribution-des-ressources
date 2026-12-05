@@ -1,0 +1,8 @@
+id:1 nom:Ciment_CPJ45 unite:sac quantite:138 prix:30.000
+id:2 nom:Acier_Tor_12mm unite:barre quantite:65 prix:34.800
+id:3 nom:Sable_Construction unite:m3 quantite:45 prix:65.000
+id:4 nom:Gravier_15_25 unite:m3 quantite:12 prix:72.000
+id:5 nom:Brique_12_Trous unite:palette quantite:25 prix:240.000
+id:6 nom:Peinture_Facade_20L unite:seau quantite:7 prix:115.500
+id:7 nom:Tube_PVC_100mm unite:barre quantite:45 prix:19.200
+id:8 nom:Boite_Clous_100mm unite:boite quantite:35 prix:14.000
